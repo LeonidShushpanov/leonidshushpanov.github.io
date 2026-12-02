@@ -30,7 +30,7 @@ Content Producer / Video Producer
 ">
 
 
-Москва, Тольятти  
+Москва  
 Удалённая работа / гибрид / офис  
 
 ---
@@ -133,7 +133,7 @@ Content Producer / Video Producer
 YouTube, VK Видео, TikTok, Shorts, Reels\*. Адаптация под платформы, вовлечённость и удержание аудитории.
 
 **Инструменты**  
-Premiere Pro, DaVinci Resolve (в процессе освоения), CapCut, Audition, Photoshop, Illustrator, After Effects, Figma.
+Premiere Pro, DaVinci Resolve, CapCut, Audition, Photoshop, Illustrator, After Effects, Figma.
 
 ---
 
@@ -179,13 +179,13 @@ Premiere Pro, DaVinci Resolve (в процессе освоения), CapCut, Au
 ---
 
 ### Контент продюсер / Формат лид  
-**YouTube, TikTok и Instagram\* — личные проекты**  
+**R&D-лаборатория форматов: независимые медиа-проекты**  
 2015 — настоящее время  
 
 **Результат:**
 - YouTube: 60 000 подписчиков, видео до 1 000 000+ просмотров  
 - TikTok: 40 000+ подписчиков, ролики с охватами 2–8 млн  
-- Instagram\*: 4 100 подписчиков, полностью органическая аудитория, 1,8 млн просмотров лучших видео  
+- Instagram\*: 5 800 подписчиков, полностью органическая аудитория, 1,8 млн просмотров лучших видео  
 - Глубокое понимание роста и падения охватов  
 
 ---

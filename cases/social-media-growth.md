@@ -1,6 +1,6 @@
 <link rel="stylesheet" href="/assets/css/lightbox.css">
 
-# Личные соцсети как лаборатория контент-форматов  
+# R&D-лаборатория форматов: независимые медиа-проекты  
 Content Producer / Video Producer
 
 <img src="/assets/images/social-1.jpg" class="zoomable" width="100%" style="border-radius:12px;">

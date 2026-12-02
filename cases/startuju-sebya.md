@@ -5,7 +5,7 @@
 <img src="/assets/images/podcast-9.jpg" class="zoomable" width="100%" style="border-radius:12px;">
 
 ## Роль
-Продюсер, режиссер, монтажер
+Продюсер проекта, режиссер
 
 ## Клиент
 Евгения - автор и ведущая подкаста "Стартую себя"

@@ -5,7 +5,7 @@
 <img src="/assets/images/papaja-3.jpg" class="zoomable" width="100%" style="border-radius:12px;">  
 
 ## Роль
-Content Producer / Field Producer / Video Producer
+Контент-продюсер / Выездной продюсер / Видеопродюсер
 
 ## Клиенты
 Форум "Влияние"  
@@ -35,7 +35,7 @@ Content Producer / Field Producer / Video Producer
 
 ---
 
-## Форум "Влияние" (июль 2024)
+## Форум "Влияние" (26 июля 2024)
 
 Подкаст-площадка была организована совместно с подкастом "Стартую себя".
 

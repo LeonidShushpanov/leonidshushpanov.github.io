@@ -45,7 +45,7 @@
 - Видео с 52 430 просмотров → 246 подписчиков (конверсия 0,47%)
 - Видео с 529 072 просмотров → 255 подписчиков (конверсия 0,05%)
 
-<div style="display:flex; gap:2%;">
+<div style="display:flex; gap:2%; margin: 20px 0;">
   <img src="/assets/images/social-15.jpg" class="zoomable" style="width:32%; border-radius:12px;">
   <img src="/assets/images/social-16.jpg" class="zoomable" style="width:32%; border-radius:12px;">
 </div>

@@ -49,6 +49,7 @@
   <img src="/assets/images/social-15.jpg" class="zoomable" style="width:32%; border-radius:12px;">
   <img src="/assets/images/social-16.jpg" class="zoomable" style="width:32%; border-radius:12px;">
 </div>
+  
 
 Вывод: Контент с умеренным охватом, но высокой глубиной вовлечения (52 сек. среднего просмотра) дает в 15 раз более высокую конверсию в подписки по сравнению с виральными роликами. Это подтверждает эффективность стратегии "удержание > охват".
 
